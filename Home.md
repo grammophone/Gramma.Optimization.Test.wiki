@@ -1,0 +1,1 @@
+This is a unit test for the [Gramma.Optimization](https://github.com/grammophone/Gramma.Optimization) library. This project should be cloned to a sibling directory where Gramma.Optimization is cloned.
